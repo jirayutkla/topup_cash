@@ -1,0 +1,22 @@
+{
+  "name": "nokcash-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:pw": "npx playwright install --with-deps",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "PWDEBUG=1 playwright test",
+    "report": "playwright show-report",
+    "trace": "playwright show-trace reports/**/trace.zip"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "typescript": "^5.6.3",
+    "ts-node": "^10.9.2",
+    "dotenv": "^16.4.5"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
